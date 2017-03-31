@@ -8,11 +8,11 @@ Sofia is using  `crontab` to plan surveillance and notifications.[Click here](ht
 
 ![](https://image.ibb.co/fy7a5a/Screenshot_from_2017_03_30_10_22_12.png)
 
-You can, of course, write any shell command you'd like.
+You can, of course, write any shell command you like.
 
-However, using:
+However, you can use:
 
 #####  `./sofia.sh -x "Do this"`
 
 This option is quite handy as it allows to trigger actions the same way you speak them.
-This makes creation and maintenance of Events easier because your commands/plugins may evolve and you won't have to replicate those updates in the Events.
+This makes creation and management of Events easier because your commands/plugins may evolve and you won't have to replicate those updates in the Events.
