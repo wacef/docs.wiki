@@ -9,14 +9,14 @@ This tutorial will help you get a free get a free Bing Speech API Key.
 
 **Third:** Subscribe to a service `Bing-Speech`:
 
-![](https://image.ibb.co/djiugF/50dea82a_53cc_11e6_81dd_590d6f83a132.png)
+![](http://img4.hostingpics.net/pics/387890Screenshotfrom20170331111004.png)
 
 **Fourth:** Accept the `Terms and Conditions` then click on `Subscribe`.
 
-![](https://cloud.githubusercontent.com/assets/11017174/17164889/785431ae-53cc-11e6-92bb-daf0ba1dd2ae.png)
+![](http://img4.hostingpics.net/pics/53835324tt.png)
 
 **Fifth:** Now you can show your key and copy one of your keys  1 or 2.
 
 
-
+![](http://img4.hostingpics.net/pics/786306Screenshotfrom20170331110155.png)
 
