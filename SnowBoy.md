@@ -19,8 +19,8 @@ Here is the procedure to follow:
 
 3. Click on **Create Hot Word**
 
-   *Hotword Name: the trigger word you want to record (low case)
-   *Language: your language, it is handy for the accent.
+   * Hotword Name: the trigger word you want to record (low case)
+   * Language: your language, it is handy for the accent.
 
 4. Click on **Record my voice**
 5. Click on **Record** for the 3 records ( your navigator may ask your for permission to use your mic, click on **Accept** )
@@ -28,13 +28,12 @@ Here is the procedure to follow:
 7. Fill the pieces of information of sex and age for your voice
 8. Click on **Run the test**
 9. Say the word with a high-level voice, it should recognize the word and indicate **Test successful**
-10. Click on ** Save and download**
+10. Click on **Save and download**
 
-   * You should get a file `<your_hotword>.pmdl` (make sure that it is all written in low case )
+    * You should get a file `<your_hotword>.pmdl` (make sure that it is all written in low case )
 
 11. Place then the file `<your_hotword>.pmdl` in ` stt_engines/snowboy/resources/ `  
 12. Close Sofia and run it again and make sure that:
 
-   * `snowboy` is selected in  `Settings / Voice recognition / Recognition of magic word`
-   * `<your_hotword>` is selected in `General / Magic word`
-  
+    *   `snowboy` is selected in  `Settings / Voice recognition / Recognition of magic word`
+    * `<your_hotword>` is selected in `General / Magic word`
