@@ -10,7 +10,7 @@ Sofia has within its system a number of STT engines for the recognition of the T
 | :---         |     :---:      |          ---: | :---           |       :---:      |          ---: |
 | Use          |:blush: Unlimited|:blush: Unlimited|:unamused: 5000/Month|:pensive: 50/ Day| Unknown    |
 | Privacy      |:blush: Offline |:blush: Offline|:pensive: Online|:pensive: Online  |:pensive: Online|
-| Language     |:blush: Your Voice|:pensive: English|:blush: Multi-Language|:blush: Multi-Language|:blush: Multi-Language  |
+| Language     |:blush: Your Voice|:pensive: English|:blush: Multilingual|:blush: Multilingual|:blush: Multilingual  |
 | Dictionary   |:unamused: Personal|:unamused: Limited|:blush: Complete|:blush: Complete|:blush: Complete|
 | Precision    |:blush: Excellent|:unamused: Good|:blush: Excellent|:blush: Excellent|:blush: Excellent|
 | Reactivity   |:blush: Very Fast|:unamused: Good|:unamused: Good| :unamused: Good  |:unamused: Good|
