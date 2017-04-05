@@ -7,7 +7,11 @@ It is done automatically at the keyword setting if the speech recognition engine
 
 ![](https://image.ibb.co/jJAyRF/Screenshot_from_2017_04_05_11_37_39.png)
 
-_You can also use keyword templates saved by other users, that is if they have a sufficient number of samples. Only the keyword `snowboy` provided with the Sofia installation is universal and can be used without recording your voice beforehand._
+```diff
++ You can also use keyword templates saved by other users, that is if they have a sufficient number of samples.
++ Only the keyword `snowboy` provided with the Sofia installation is universal and can be used without
++ recording your voice beforehand.
+```
 
 The Snowboy hotword detection engine allows you to record a magic word to recognize via your own voice.
 Here is the procedure to follow:
