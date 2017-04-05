@@ -4,7 +4,7 @@ The speech to text engine is a need to transcript sound to text.
 
 ## Comparing
 
-Sofia has within its system a number of STT engines for the recognition of the Trigger (hot ward) and the recognition of commands ( ex: play music ). This is a table that compares between the STT and their use. 
+Sofia has within its system a number of STT engines for the recognition of the Trigger (hotword) and the recognition of commands ( ex: play music ). This is a table that compares between the STT and their use. 
 
 |              |    SnowBoy        | PocketSohinx  |Bing Speech API |Google Speech API |Wit            |
 | :---         |     :---:      |          ---: | :---           |       :---:      |          ---: |
@@ -19,7 +19,7 @@ Sofia has within its system a number of STT engines for the recognition of the T
 | **Our choice**    |:+1: __Trigger__     |                   |:+1: __Commands__  |                  |               |
 
 
-- To create triggers or hot wards visit this [Link](https://github.com/wacef/docs/wiki/SnowBoy)
+- To create triggers or hotwords visit this [Link](https://github.com/wacef/docs/wiki/SnowBoy)
 - To obtain a Bing Speech API key visit this [page](https://github.com/wacef/docs/wiki/Get-Bing-Speech-API-Key)
 
 ## To select it in Sofia
