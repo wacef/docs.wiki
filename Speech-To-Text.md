@@ -22,7 +22,7 @@ Sofia has within its system a number of STT engines for the recognition of the T
 - To create triggers or hot wards visit this [Link](https://github.com/wacef/docs/wiki/SnowBoy)
 - To obtain a Bing Speech API key visit this [page](https://github.com/wacef/docs/wiki/Get-Bing-Speech-API-Key)
 
-## To select it Sofia
+## To select it in Sofia
 The selection of the Speech To Text engine is done in the main menu:
 - Settings > Voice Recognition > Recognition of magic word
 - Settings > Voice recognition > Recognition of magic commands
