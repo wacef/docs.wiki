@@ -16,4 +16,6 @@ Sofia has within its system a number of STT engines for the recognition of the T
 | Reactivity   |:blush: Very Fast|:unamused: Good|:unamused: Good| :unamused: Good  |:unamused: Good|
 | For Trigger|:white_check_mark:|:white_check_mark:|                 |                  |               |
 | For Commands |                 |                |:white_check_mark: |:white_check_mark: |:white_check_mark: |
-| **My choice**    |:+1: Trigger     |                   |:+1: Commands  |                  |               |
+| **My choice**    |:+1: __Trigger__     |                   |:+1: __Commands__  |                  |               |
+
+To create triggers or hot wards visit this link
