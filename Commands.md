@@ -18,8 +18,20 @@ _Before the_ `==` we find the expression that will be recognized:
     * You can capture multiple groups and index it with `(1)`,`(2)`, `(3)` ...
 * Use the `>` to create nested commands (listed below)
 
-_After the _ `==` we find the `shell` command to be executed, you can use also the following variables and functions:
+_After the_ `==` we find the `shell` command to be executed, you can use also the following variables and functions:
 * `say`: to make Sofia talk
 * `$trigger`: the name of `SOFIA` as defined in Settings > General > Magic Word
 * `$username`: your name as defined in Settings > General > Username
-* `order`: the command that has been recognized
+* `$order`: the command that has been recognized
+
+## Advice
+It is very importing to carefully choose the words and locations of `*` in your order patterns.
+
+Here are a few tips:
+
+* Use discriminated words, avoid words that are too short and too simple
+* Use `*` at the end of the words to match their different closings 
+    * Ex: OPEN * DOOR * will match "Open the door" and "Please open the door"
+* The commands defined in the command file are evaluated from top to bottom, put the least discriminating patterns below
+    Ex: OPEN * DOOR * GARAGE must be placed before OPEN * DOOR * in the command file, otherwise it will be `"hidden"` by the last one.
+* Finally, if you use a "forward all" command (ex: * == ...), it should be placed at the bottom of the file, otherwise the other commands will be "hidden"
