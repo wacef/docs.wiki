@@ -36,3 +36,40 @@ Here are a few tips:
     Ex: `OPEN * DOOR * GARAGE` must be placed before `OPEN * DOOR *` in the command file, otherwise it will be `"hidden"` by the last one.
 * Finally, if you use a "forward all" command (ex: `* == ...`), it should be placed at the bottom of the file, otherwise the other commands will be `"hidden"`
 
+## Send HTTP requests
+```diff
+ *TURN*ON*LIGHT*==say "Ok" && jv_curl "http://10.0.0.117/home.php?action=turnon&device=light"
+```
+You can also make Sofia respond with an HTTP request:
+```diff
+*WHAT*TEMPERATURE*==say "The temperature is $(curl -s "http://10.0.0.117/home.php?action=info&device=room" | jq -r '.result.temp') degree"
+```
+## Give multiple orders at once
+
+You can also give several orders at once, such as asking for the time and the weather condition.
+Simply configure your command separator in:
+
+Settings > General > Multi-command separator
+
+Initially, it is empty (deactivated), fill it in for example with `then` or `and`.
+You will then be able to:
+
+![](https://image.ibb.co/cNicmF/Screenshot_from_2017_04_05_15_22_17.png)
+
+
+## Nested Commands
+
+Sofia can respond to an order by a succession of questions, in order to build and execute complex commands.
+To do this, you must indent the commands with the> character as if it were an email discussion, for example:
+
+![](https://image.ibb.co/iJCytv/Screenshot_from_2017_04_05_15_26_06.png)
+
+Gives you the following discussion:
+
+![](https://image.ibb.co/hUD4Yv/Screenshot_from_2017_04_05_15_39_29.png)
+
+## Comments
+
+You can also deactivate temporarily a command by adding in the start the character `#`: 
+
+ ![](https://image.ibb.co/jhbf6F/Screenshot_from_2017_04_05_15_45_40.png)
