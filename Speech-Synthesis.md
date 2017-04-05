@@ -14,7 +14,7 @@ Sofia offers a number of TTS for speech synthesis which makes SOFIA talk (ex: Yo
 | Latency      |:grin: Fast|:unamused: Not Fast|:grin: Fast|:grin: Fast|
 | Fluidity     |:grin: Excellent|:unamused: Good|:pensive: Average|:grin: Excellent|
 | Clarity      |:blush: Good|:blush: Good|:pensive: Average| :grin: Excellent  |
-| **Our choice**    |:+1: __For Linux__     |                   |:+1: __For OSX__  |                  |
+| **Our choice**    |:+1: __For Linux__     |                   ||       :+1: __For OSX__             |
 
 ## To select it in Sofia:
 
