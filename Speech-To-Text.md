@@ -8,12 +8,12 @@ Sofia has within its system a number of STT engines for the recognition of the T
 
 |              | SnowBoy        | PocketSohinx  |Bing Speech API |Google Speech API |Wit            |
 | :---         |     :---:      |          ---: | :---           |       :---:      |          ---: |
-| Use          | :-)            | git status    | git status     | git status       | git status    |
-| Privacy      | git diff       | git diff      | git status     | git status       | git status    |
-| Language     | git diff       | git diff      | git status     | git status       | git status    |
-| Dictionary   | git diff       | git diff      | git status     | git status       | git status    |
-| Precision    | git diff       | git diff      | git status     | git status       | git status    |
-| Reactivity   | git diff       | git diff      | git status     | git status       | git status    |
-| Privacy      | git diff       | git diff      | git status     | git status       | git status    |
-| Privacy      | git diff       | git diff      | git status     | git status       | git status    |
-| Privacy      | git diff       | git diff      | git status     | git status       | git status    |
+| Use          |:blush: Unlimited|:blush: Unlimited|:unamused: 5000/Month|:pensive: 50/ Day| Unknown    |
+| Privacy      |:blush: Offline |:blush: Offline|:pensive: Online|:pensive: Online  |:pensive: Online|
+| Language     |:blush: Your Voice|:pensive: English|:blush: Multi-Language|:blush: Multi-Language|:blush: Multi-Language  |
+| Dictionary   |:unamused: Personal|:unamused: Limited|:blush: Complete|:blush: Complete|:blush: Complete|
+| Precision    |:blush: Excellent|:unamused: Good|:blush: Excellent|:blush: Excellent|:blush: Excellent|
+| Reactivity   |:blush: Very Fast|:unamused: Good|:unamused: Good| :unamused: Good  |:unamused: Good|
+| For Trigger|:white_check_mark:|:white_check_mark:|                 |                  |               |
+| For Commands |                 |                |:white_check_mark: |:white_check_mark: |:white_check_mark: |
+| **My choice**    |:+1: Trigger     |                   |:+1: Commands  |                  |               |
