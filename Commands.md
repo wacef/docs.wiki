@@ -31,7 +31,8 @@ Here are a few tips:
 
 * Use discriminated words, avoid words that are too short and too simple
 * Use `*` at the end of the words to match their different closings 
-    * Ex: OPEN * DOOR * will match "Open the door" and "Please open the door"
+    * Ex:` OPEN * DOOR * `will match "Open the door" and "Please open the door"
 * The commands defined in the command file are evaluated from top to bottom, put the least discriminating patterns below
-    Ex: OPEN * DOOR * GARAGE must be placed before OPEN * DOOR * in the command file, otherwise it will be `"hidden"` by the last one.
-* Finally, if you use a "forward all" command (ex: * == ...), it should be placed at the bottom of the file, otherwise the other commands will be "hidden"
+    Ex: `OPEN * DOOR * GARAGE` must be placed before `OPEN * DOOR *` in the command file, otherwise it will be `"hidden"` by the last one.
+* Finally, if you use a "forward all" command (ex: `* == ...`), it should be placed at the bottom of the file, otherwise the other commands will be `"hidden"`
+
