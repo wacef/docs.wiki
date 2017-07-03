@@ -31,7 +31,7 @@ To fulfill all theses needs and more we created `SOFIA`.
 
 Sofia is a basic artificial intelligence system.
 
-To start with, we have to first give credentials to [Alexander Méley](https://github.com/alexylem/) for creating Jarvis which made it pretty easy to start one's own smart system.
+
 
 With that being said, we'll show the features and the contents with what we tried to fulfill the needs described in the first section. 
 
