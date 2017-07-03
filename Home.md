@@ -29,7 +29,7 @@ To fulfill all theses needs and more we created `SOFIA`.
 
 ![](https://image.ibb.co/dOZNka/Screenshot_from_2017_03_30_10_09_47.png)
 
-Sofia is a [Jarvis](https://github.com/alexylem/jarvis/) based artificial intelligence system.
+Sofia is a basic artificial intelligence system.
 
 To start with, we have to first give credentials to [Alexander Méley](https://github.com/alexylem/) for creating Jarvis which made it pretty easy to start one's own smart system.
 
